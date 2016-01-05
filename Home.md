@@ -1,8 +1,8 @@
 # Dúvidas:
 
-// Dúvidas: Por que eu preciso adicionar [0] ao final quando dou um getElementsByClassName ?! ( javascript)
+// Por que eu preciso adicionar [0] ao final quando dou um getElementsByClassName ?! ( javascript)
 
-// Dúvidas: É errado separar os js para cada funcionalidade?!
+// É errado separar os js para cada funcionalidade?!
 
 # Analisar:
 
