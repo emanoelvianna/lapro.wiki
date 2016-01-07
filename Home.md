@@ -13,13 +13,13 @@
 
 # Tarefas
 
-// Tarefa1 :
+_// Tarefa1 :_
 
-1.1 Editar campo de label do item. 
-1.2 Trazer campo de input preenchido com a label atual. 
-1.1 Teste unitário (Jasmine).
-1.3 Teste de aceitação (Protractor js).
+_1.1 Editar campo de label do item. _
+_1.2 Trazer campo de input preenchido com a label atual. _
+_1.1 Teste unitário (Jasmine)._
+_1.3 Teste de aceitação (Protractor js)._
 
-// Tarefa2 : 
+_// Tarefa2 : _
 
-2.1 Buscar item ao clicar no botão buscar.
+_2.1 Buscar item ao clicar no botão buscar._
