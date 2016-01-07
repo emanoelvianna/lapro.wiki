@@ -11,7 +11,7 @@
 // Pela quantidade de navegações não seria uma boa ideia utilizar o include do angularjs?
 
 
-**# Tarefas**
+# Tarefas
 
 Tarefa1 :
 
