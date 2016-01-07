@@ -25,4 +25,8 @@ Tarefa1 :
 
 Tarefa2 : 
 
-2.1 Buscar item ao clicar no botão buscar._
+2.1 Buscar item ao clicar no botão buscar.
+
+Tarefa3 :
+
+3 Visual da pagina da gaveta de tubos.
