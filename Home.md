@@ -9,3 +9,17 @@
 # Analisar:
 
 // Pela quantidade de navegações não seria uma boa ideia utilizar o include do angularjs?
+
+
+# Tarefas
+
+// Tarefa1 :
+
+1.1 Editar campo de label do item. 
+1.2 Trazer campo de input preenchido com a label atual. 
+1.1 Teste unitário (Jasmine).
+1.3 Teste de aceitação (Protractor js).
+
+// Tarefa2 : 
+
+2.1 Buscar item ao clicar no botão buscar.
