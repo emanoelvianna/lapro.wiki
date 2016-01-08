@@ -8,7 +8,7 @@ Protractor( teste de aceitação )
 
 Indexdb( persistencia )
 
-# Algumas coisas para se pensar sobre o desenvolvimento:
+## Algumas coisas para se pensar sobre o desenvolvimento:
 
 
  
