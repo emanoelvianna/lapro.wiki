@@ -12,6 +12,7 @@ Indexdb( persistencia )
 
 nova geladeira => nova gaveta.
 
+Para cada etapa irá existir um conjunto de opções, por exemplo na etapa nova gaveta deve ser definir o tamanho da gaveta 10x10, por exemplo.
 
 
 
