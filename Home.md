@@ -10,5 +10,9 @@ Indexdb( persistencia )
 
 ### Algumas coisas para se pensar sobre o desenvolvimento:
 
+nova geladeira => nova gaveta.
+
+
+
 
  
