@@ -9,3 +9,6 @@ http://imasters.com.br/front-end/javascript/teste-unitario-do-javascript-com-jas
 http://matheusazzi.com/teste-seu-javascript/
 
 http://www.raphaelfabeni.com.br/brincando-com-jasmine/
+
+http://code.tutsplus.com/tutorials/testing-your-javascript-with-jasmine--net-21229
+
