@@ -18,6 +18,9 @@ Para cada etapa irá existir um conjunto de opções, por exemplo na etapa nova 
 
 
 Ref para designer das paginas:
+
 https://trello.com/
+
 https://atom.io/
+
 http://afonsopacifer.github.io/open-source-checklist/
